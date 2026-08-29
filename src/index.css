@@ -1,0 +1,115 @@
+:root {
+  --bg: #FAF7F2;
+  --bg-alt: #F1EBDF;
+  --card: #FFFFFF;
+  --ink: #1E1B17;
+  --ink-soft: #5C564C;
+  --ink-faint: #9A9284;
+  --primary: #C4602A;
+  --primary-deep: #A24E20;
+  --primary-soft: #FBEADD;
+  --line: #E6DECD;
+  --line-strong: #D6CAB2;
+  --shadow: 0 1px 2px rgba(30, 27, 23, 0.05), 0 14px 32px rgba(30, 27, 23, 0.08);
+  --shadow-lg: 0 24px 56px rgba(196, 96, 42, 0.16);
+
+  --font-display: "Space Grotesk", "Inter", -apple-system, sans-serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --sidebar-w: 380px;
+  --radius: 14px;
+  --radius-sm: 9px;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #121110;
+  --bg-alt: #191712;
+  --card: #1D1A15;
+  --ink: #F5F0E6;
+  --ink-soft: #B6AC9B;
+  --ink-faint: #756C5D;
+  --primary: #E48242;
+  --primary-deep: #F0995E;
+  --primary-soft: rgba(228, 130, 66, 0.14);
+  --line: #2B2620;
+  --line-strong: #3A3327;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.35), 0 16px 36px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 26px 60px rgba(228, 130, 66, 0.2);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.35s ease, color 0.35s ease;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+p {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+::selection {
+  background: var(--primary);
+  color: #fff;
+}
